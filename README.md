@@ -4,7 +4,7 @@
 *Hardware-Accelerated Systems (FPGA / RTL) · Systems Programming (C/C++) · Distributed Backends · Applied ML*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shivamjha07--ctrl-181717?style=flat-square&logo=github)](https://github.com/Shivamjha07-ctrl)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivam--kumar--jha-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/shivam-kumar-jha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivam--kumar--jha-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/shivam-kumar-jha-460987211)
 [![Email](https://img.shields.io/badge/Email-jhas5984%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:jhas5984@gmail.com)
 
 ## Engineering Portfolio

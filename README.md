@@ -17,7 +17,7 @@
 | **[Algorithm Engineering](https://github.com/Shivamjha07-ctrl/algorithm-engineering)** | Systems & Algorithms | C++17, CMake | Sub-microsecond (`0.09 µs`) Prefix Trie & KMP autocomplete + LZ77, Huffman, RLE & Deflate-Lite (`14.6%` ratio) |
 | **[File Distribution System](https://github.com/Shivamjha07-ctrl/file-distribution-system)** | Distributed Networking | Python, TCP Sockets, SQLite, AES-256-GCM | Multithreaded server-initiated distribution, group broadcasts, SHA-256-keyed AES-256 encryption & byte-offset resume |
 | **[SIC/XE Two-Pass Assembler](https://github.com/Shivamjha07-ctrl/sic-xe-two-pass-assembler)** | Systems Software | C++17, CMake | Full Format 1/2/3/4 NI-XBPE encoder, SYMTAB/OPTAB, PC/Base relative addressing & H/T/M/E object generation |
-| **[Online Judges CP Library](https://github.com/Shivamjha07-ctrl/online-judges-cp-library)** | Competitive Programming | C++17 | Verified templates for HLD, Tarjan SCC, Lazy/Persistent SegTrees, FFT/NTT, Dinic Max Flow, Miller-Rabin & Grundy |
+| **[C++17 Algorithms Library](https://github.com/Shivamjha07-ctrl/cpp-algorithms-library)** | Algorithms & Data Structures | C++17 | Verified templates for HLD, Tarjan SCC, Lazy/Persistent SegTrees, FFT/NTT, Dinic Max Flow, Miller-Rabin & Grundy |
 
 ## Core Technical Stack
 - **Languages:** `C` · `C++17` · `Python` · `Verilog / SystemVerilog` · `Embedded C` · `Dart` · `JavaScript`

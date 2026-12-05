@@ -12,7 +12,7 @@
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | **[Intelliflow FPGA Traffic System](https://github.com/Shivamjha07-ctrl/Intelliflow-fpga-traffic-system)** | FPGA / RTL & Embedded | Verilog, SystemVerilog, MicroBlaze C, AXI4-Lite, VGA/UART | Adaptive EMA + sensor-fusion traffic FSM on Basys-3; 98.2% avg queue reduction in rush-hour golden model |
-| **[Dhadkan Healthcare App](https://github.com/Shivamjha07-ctrl/dhadkan-healthcare-app)** | Full-Stack Clinical Health | Flutter, Express, MongoDB, Socket.IO, Docker | Real-time vitals telemetry, ECG upload, consultation transcription, RBAC, and clinical critical-alert engine |
+| **[Hridaya Healthcare App](https://github.com/Shivamjha07-ctrl/hridaya-healthcare-app)** | Full-Stack Clinical Health | Flutter, Express, MongoDB, Socket.IO, Docker | Real-time vitals telemetry, ECG upload, consultation transcription, RBAC, and clinical critical-alert engine |
 | **[Stock Index Prediction](https://github.com/Shivamjha07-ctrl/stock-index-prediction)** | Applied ML / Quantitative | Python, TensorFlow, NumPy, Pandas | 13-year forecasting comparing LSTM, Bi-LSTM, CNN, RNN, GRU, OLS & RANSAC with walk-forward backtester |
 | **[Algorithm Engineering](https://github.com/Shivamjha07-ctrl/algorithm-engineering)** | Systems & Algorithms | C++17, CMake | Sub-microsecond (`0.09 µs`) Prefix Trie & KMP autocomplete + LZ77, Huffman, RLE & Deflate-Lite (`14.6%` ratio) |
 | **[File Distribution System](https://github.com/Shivamjha07-ctrl/file-distribution-system)** | Distributed Networking | Python, TCP Sockets, SQLite, AES-256-GCM | Multithreaded server-initiated distribution, group broadcasts, SHA-256-keyed AES-256 encryption & byte-offset resume |
